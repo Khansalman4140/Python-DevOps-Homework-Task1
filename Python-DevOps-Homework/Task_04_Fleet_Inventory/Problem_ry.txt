@@ -1,0 +1,2 @@
+List থেকে first and last element extract করা।
+Explanation: servers[0] first element, servers[-1] last element।

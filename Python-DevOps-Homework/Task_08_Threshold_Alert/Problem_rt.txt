@@ -1,0 +1,2 @@
+CPU load float -> percentage string।
+Explanation: f-string use করে float কে percentage e convert।

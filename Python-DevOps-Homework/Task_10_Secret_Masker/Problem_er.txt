@@ -1,0 +1,2 @@
+API key mask করা।
+Explanation: Slicing দিয়ে first 4 chars দেখানো, baki '*' দিয়ে hide।

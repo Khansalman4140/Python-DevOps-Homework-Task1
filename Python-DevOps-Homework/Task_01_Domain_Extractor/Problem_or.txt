@@ -1,0 +1,4 @@
+URL থেকে domain name বের করা।
+Example: https://api.github.com/v3 -> github.com
+
+Explanation: split('//') দিয়ে scheme remove করা হয়, split('/') দিয়ে domain বের করা হয়।

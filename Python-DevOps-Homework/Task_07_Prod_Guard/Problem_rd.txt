@@ -1,0 +1,2 @@
+Production environment এ delete prevent করা।
+Explanation: if condition দিয়ে safety gate।

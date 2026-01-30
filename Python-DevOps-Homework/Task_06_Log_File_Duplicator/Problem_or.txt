@@ -1,0 +1,2 @@
+app.log এর 5 copy তৈরি করা।
+Explanation: shutil.copy(source, destination) ব্যবহার করা হয়।

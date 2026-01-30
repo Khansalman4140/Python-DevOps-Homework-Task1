@@ -1,0 +1,3 @@
+User input থেকে safe bucket name তৈরি করা।
+Example: 'My Project Backup' -> 'my-project-backup'
+Explanation: strip() whitespace remove করে, replace() space->hyphen, lower() lowercase করে।
